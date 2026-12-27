@@ -1,0 +1,47 @@
+:root {
+  /* Colors */
+  --accent: #0F766E;
+  --accent-hover: #115E59;
+  --accent-subtle: #CCFBF1;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-inverse: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-subtle: #F8FAFC;
+  --list-bg: #F1F5F9;
+  --border: #E2E8F0;
+  --border-strong: #C1C7D0;
+  --danger: #C9372C;
+  --danger-bg: #FFECEB;
+  --success: #1F845A;
+  --warning: #E56910;
+
+  /* Board background */
+  --board-bg: linear-gradient(135deg, #134E4A 0%, #0F766E 55%, #14B8A6 100%);
+  --board-header-bg: rgba(0, 0, 0, 0.22);
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+
+  /* Radii */
+  --radius-card: 8px;
+  --radius-modal: 12px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 1px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+  --shadow-card-hover: 0 4px 8px -2px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+  --shadow-modal: 0 8px 16px -4px rgba(9, 30, 66, 0.25), 0 0 1px rgba(9, 30, 66, 0.31);
+
+  /* Spacing & Layout */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --topbar-h: 48px;
+  --list-w: 272px;
+}
